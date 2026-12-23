@@ -1,0 +1,20 @@
+{
+  "title": "30 Verified Explicit (U,V,W) Bilinear Decompositions over F_2 and F_3",
+  "description": "<p>Self-contained collection of 30 explicit (U, V, W) bilinear decompositions (159,661 tensor coordinates, 1,551 rank-1 terms) for truncated polynomial rings, modular finite group algebras, and matrix rings over F_2 and F_3, with a verifier that uses only the Python 3 standard library and integer arithmetic.</p><p>For multiplication in F_2[X]/(X^n), four entries use one term fewer than the values in Table I of Pokhriyal (arXiv:2612.34217, December 2026): n = 16 (56 instead of 57), n = 19 (69 instead of 70), n = 20 (74 instead of 75), and n = 21 (79 instead of 80). All entries are explicit upper bounds; the README lists the three cases where the exact rank is noted.</p><p>License: MIT + NO CLAUDE License (MITNC-1.0), a source-available license with MIT-style permissions for everyone except Anthropic, PBC. See the LICENSE file.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed",
+  "creators": [
+    {
+      "name": "KΛRMA"
+    }
+  ],
+  "keywords": [
+    "bilinear complexity",
+    "tensor rank",
+    "truncated polynomial multiplication",
+    "finite fields",
+    "group algebras",
+    "explicit decompositions"
+  ]
+}

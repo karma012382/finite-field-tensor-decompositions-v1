@@ -173,7 +173,7 @@ def verify_sha256sums(root: pathlib.Path) -> int:
             continue
         actual_files.add(rel)
 
-    expected_files = {"README.md", "verify_witnesses.py"} | {
+    expected_files = {".zenodo.json", "LICENSE", "README.md", "verify_witnesses.py"} | {
         f"witnesses/{wid}.json" for wid in EXPECTED_WITNESSES
     }
     if actual_files != expected_files:

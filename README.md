@@ -110,5 +110,13 @@ Every file under `witnesses/*.json` contains exactly eight fields:
 
 - `README.md` — summary tables, scope separation, and schema documentation.
 - `verify_witnesses.py` — standalone zero-float mathematical, schema, column-rank, and SHA-256 verifier.
-- `SHA256SUMS.txt` — SHA-256 digests for `README.md`, `verify_witnesses.py`, and all 30 files in `witnesses/*.json`.
+- `LICENSE` — MIT + NO CLAUDE License (`MITNC-1.0`).
+- `.zenodo.json` — archive metadata for the Zenodo record.
+- `SHA256SUMS.txt` — SHA-256 digests for `README.md`, `LICENSE`, `.zenodo.json`, `verify_witnesses.py`, and all 30 files in `witnesses/*.json`.
 - `witnesses/*.json` — 30 explicit bilinear decomposition witnesses.
+
+---
+
+## License
+
+Version 1.3.2 and later are released under the **MIT + NO CLAUDE License** ([`MITNC-1.0`](https://github.com/the-shop/mitnc), SPDX `LicenseRef-MITNC-1.0`); see [`LICENSE`](LICENSE). It grants MIT-style permissions to everyone except Anthropic, PBC, its affiliates, and the crawlers, training pipelines, and models they operate. It is a source-available license, not an OSI-approved open-source license.
