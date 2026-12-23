@@ -1,0 +1,2 @@
+# Keep files byte-identical on every platform so SHA256SUMS.txt matches.
+* -text

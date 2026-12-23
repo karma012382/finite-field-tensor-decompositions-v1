@@ -162,9 +162,13 @@ def verify_sha256sums(root: pathlib.Path) -> int:
     for p in sorted(root.rglob("*")):
         if not p.is_file():
             continue
-        if "__pycache__" in p.parts:
+        rel_path = p.relative_to(root)
+        if "__pycache__" in rel_path.parts:
             continue
-        rel = p.relative_to(root).as_posix()
+        # Git metadata (.git/, .gitattributes) is present in a clone but is not part of the package.
+        if rel_path.parts[0] in {".git", ".gitattributes"}:
+            continue
+        rel = rel_path.as_posix()
         if rel == "SHA256SUMS.txt":
             continue
         actual_files.add(rel)
