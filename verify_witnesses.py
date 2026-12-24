@@ -59,6 +59,7 @@ EXPECTED_WITNESSES: dict[str, tuple[str, int, int, int]] = {
     "f2_T10_R30": ("F_2[X]/(X^10)", 2, 10, 30),
     "f2_T12_R38": ("F_2[X]/(X^12)", 2, 12, 38),
     "f2_T13_R43": ("F_2[X]/(X^13)", 2, 13, 43),
+    "f2_T14_R50": ("F_2[X]/(X^14)", 2, 14, 50),
     "f2_T15_R51": ("F_2[X]/(X^15)", 2, 15, 51),
     "f2_T16_R56": ("F_2[X]/(X^16)", 2, 16, 56),
     "f2_T17_R61": ("F_2[X]/(X^17)", 2, 17, 61),
@@ -863,7 +864,7 @@ def main() -> int:
         )
 
     if seen_ids != set(EXPECTED_WITNESSES.keys()):
-        raise AssertionError("Verified witness set does not match expected 30 witnesses")
+        raise AssertionError("Verified witness set does not match expected 31 witnesses")
 
     elapsed_ms = (time.monotonic_ns() - t0_ns) // 1_000_000
     print("-" * 102)
