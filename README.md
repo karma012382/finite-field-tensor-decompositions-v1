@@ -16,23 +16,22 @@ python3 -I -B -X utf8 -W error verify_witnesses.py
 python3 -I -B -X utf8 -W error verify_witnesses.py --force-fail
 ```
 
-No third-party packages are required. Verification runtime depends on local hardware and Python version.
+No third-party packages are required.
 
 ---
 
 ## Scope and Exactness Separation
 
 - **Explicit upper bounds:** Every bundled JSON file certifies an **explicit bilinear decomposition upper bound** $R_{\mathbb{F}_q}(\mathcal{A}) \le R$ verified across all $n^3$ basis product coordinates.
-- **Column rank vs. global optimality:** `verify_witnesses.py` verifies that the $R$ simple tensors $u_t \otimes v_t \otimes w_t \in \mathbb{F}_q^{n^3}$ are linearly independent over $\mathbb{F}_q$ (`col_rank == R`) and that deleting any single term introduces at least one coordinate error. Linear independence certifies that no proper subset of the listed terms can be recombined to recover the tensor; it does **not** prove global optimality over arbitrary decompositions.
+- **Column rank:** `verify_witnesses.py` verifies that the $R$ simple tensors $u_t \otimes v_t \otimes w_t \in \mathbb{F}_q^{n^3}$ are linearly independent over $\mathbb{F}_q$ (`col_rank == R`) and that deleting any single term introduces at least one coordinate error. Linear independence certifies that no proper subset of the listed terms can be recombined to recover the tensor.
 - **Exact rank entries:** Among the 30 algebras in this collection, exact tensor rank is noted separately only for:
   - $\mathbb{F}_3[X]/(X^6)$: exact rank $R = 13$.
   - $\mathbb{F}_3[D_8]$: exact rank $R = 11$.
   - $\mathbb{F}_3[Q_8]$: exact rank $R = 11$.
-- All other 27 entries are presented strictly as explicit bilinear decomposition upper bounds.
 
 ---
 
-## Witness Summary (30 JSON Files, `BAD = 0`)
+## Witness Summary (30 JSON files)
 
 ### 1. Binary Truncated Polynomial Rings $\mathbb{F}_2[X]/(X^n)$ (13 Witnesses)
 
