@@ -24,7 +24,7 @@ No third-party packages are required.
 
 - **Explicit upper bounds:** Every bundled JSON file certifies an **explicit bilinear decomposition upper bound** $R_{\mathbb{F}_q}(\mathcal{A}) \le R$ verified across all $n^3$ basis product coordinates.
 - **Column rank:** `verify_witnesses.py` verifies that the $R$ simple tensors $u_t \otimes v_t \otimes w_t \in \mathbb{F}_q^{n^3}$ are linearly independent over $\mathbb{F}_q$ (`col_rank == R`) and that deleting any single term introduces at least one coordinate error. Linear independence certifies that no proper subset of the listed terms can be recombined to recover the tensor.
-- **Exact rank entries:** Among the 30 algebras in this collection, exact tensor rank is noted separately only for:
+- **Exact rank entries:** For three of the 30 algebras the listed number is the exact tensor rank:
   - $\mathbb{F}_3[X]/(X^6)$: exact rank $R = 13$.
   - $\mathbb{F}_3[D_8]$: exact rank $R = 11$.
   - $\mathbb{F}_3[Q_8]$: exact rank $R = 11$.
@@ -35,7 +35,7 @@ No third-party packages are required.
 
 ### 1. Binary Truncated Polynomial Rings $\mathbb{F}_2[X]/(X^n)$ (13 Witnesses)
 
-Comparison values are taken from Pokhriyal ([arXiv:2612.34217](https://arxiv.org/pdf/2612.34217#page=2), Table I) as of December 2026. Exactly **four** entries ($n = 16, 19, 20, 21$) achieve a strict $-1$ term improvement; $n = 22, 23, 24$ (along with $n = 10, 12, 13, 15, 17, 18$) match existing published values as independent explicit witnesses.
+Comparison values are taken from Pokhriyal ([arXiv:2612.34217](https://arxiv.org/pdf/2612.34217#page=2), Table I) as of December 2026. **Four** entries ($n = 16, 19, 20, 21$) improve the published value by one term, and the other nine match it with independent explicit witnesses.
 
 | Witness ID | Algebra | Dim $n$ | Terms $R$ | Published Ref. | Comparison | Coords ($n^3$) |
 | :--- | :--- | :---: | :---: | :---: | :--- | ---: |
